@@ -60,13 +60,91 @@ export default function IndexPage() {
       </section>
       
       <section id="hardware"
-      className="w-full flex flex-col items-center">
+      className="w-full flex flex-col items-center gap-8">
         <div className="w-[85%] mx-auto mb-15 text-brand-black text-center">
           <h2>
             Start with Hardware. Or Start with Services. We’re Built to Scale with You.
           </h2>
+          <h3 className="">
+              One partner for both, from the first install to the finall buyback.
+            </h3>
         </div>
-        <div className="max-w-7xl w-[85%] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div className="max-w-7xl w-[85%] mx-auto grid grid-cols-1 gap-8 rounded-2xl overflow-hidden shadow-lg">
+          <Blurb 
+              media={{
+                type: "image",
+                src: "/hardware-image.webp",
+                alt: "View our products card image.",
+                width: 700,
+                height: 500,
+              }}
+              text={
+                <>
+                  <div className="flex flex-col lg:pt-8 gap-2.5">
+                    <h3 className="pl-2.5 border-l-4 border-brand-navy text-brand-navy">
+                      Hardware that fits into a bigger picture
+                    </h3>
+                    <p className="font-medium">New and refurbished POS hardware, sourced, staged, and recovered across the full fleet.</p>
+                    <p>Buy it new, buy it certified refurbished, or sell us what you're retiring.</p>
+                  </div>
+                </>
+              }
+              textColor="text-brand-black"
+              bgColor="bg-white"
+          />
+        </div>
+        <div className="max-w-7xl w-[85%] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <Card
+            text={
+              <>
+                <h3 className="text-brand-navy">Buy New</h3>
+                <p className="">
+                  New POS hardware from every major manufacturer, shipped nationwide.
+                </p>
+              </>
+            }
+            link={{
+              href: "/products#pos",
+              label: "Shop Hardware",
+              variant: "dark",
+              prefetch: false
+            }}
+          />
+          <Card
+            text={
+              <>
+                <h3 className="text-brand-navy">Buy Refurbished</h3>
+                <p className="">
+                  Certified refurbished terminals and peripherals, up to 60% below new.
+                </p>
+              </>
+            }
+            link={{
+              href: "/services",
+              label: "See Refurbished",
+              variant: "dark",
+              prefetch: false
+            }}
+          />
+          <Card
+            text={
+              <>
+                <h3 className="text-brand-navy">Buyback & Trade-In</h3>
+                <p className="">
+                  Sell your used POS hardware for payment, or trade it in for credit toward new or 
+                  refurbished, with 10% added.
+                </p>
+              </>
+            }
+            link={{
+              href: "/products#pos",
+              label: "Send Your Hardware List",
+              variant: "dark",
+              prefetch: false
+            }}
+          />
+        </div>
+        {/* <div className="max-w-7xl w-[85%] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8">
           <Card 
             imageSrc="/hardware-image.webp"
             imageAlt="View our products card image"
@@ -106,7 +184,7 @@ export default function IndexPage() {
               prefetch: false
             }}
           />
-        </div>
+        </div> */}
       </section>
 
       <section className="w-[80%] my-15 mx-auto">

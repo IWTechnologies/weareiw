@@ -20,7 +20,7 @@ type VideoMedia = {
 type Media = ImageMedia | VideoMedia;
 
 interface BlurbProps {
-    media: Media;
+    media?: Media;
     text: ReactNode;
     link?: { 
         href: string;
@@ -31,7 +31,7 @@ interface BlurbProps {
     reverse?: boolean;
     rounded?: boolean;
     textColor?: "text-white" | "text-brand-black";
-    bgColor?: "" | "bg-brand-black";
+    bgColor?: "" | "bg-brand-black" | "bg-white";
 };
 
 export default function Blurb({ media, text, link, reverse=false, rounded=false, textColor="text-white", bgColor="" }: BlurbProps) {
@@ -41,14 +41,14 @@ export default function Blurb({ media, text, link, reverse=false, rounded=false,
         lg:flex-row
         ${reverse ? "lg:flex-row-reverse" : ""}
         `}>
-            {media.type === "image" && (
+            {media?.type === "image" && (
                 <Image
                 className={`w-full lg:w-1/2 h-auto lg:h-full object-contain lg:object-cover
                 ${rounded ? "rounded-2xl" : ""}`} 
                 src={media.src} alt={media.alt} title={media.title} width={media.width} height={media.height}
                 sizes="(max-width: 1024px) 100vw, 50vw" />
             )}
-            {media.type === "video" && (
+            {media?.type === "video" && (
                 <div className="w-full h-auto lg:w-1/2 lg:h-full aspect-video">
                     <YoutubeFacade youtubeId={media.youtubeId} />
                 </div>
