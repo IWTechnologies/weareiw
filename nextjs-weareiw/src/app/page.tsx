@@ -144,47 +144,126 @@ export default function IndexPage() {
             }}
           />
         </div>
-        {/* <div className="max-w-7xl w-[85%] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8">
-          <Card 
-            imageSrc="/hardware-image.webp"
-            imageAlt="View our products card image"
-            imageWidth={663}
-            imageHeight={432}
+
+        {/* SERVICES */}
+        <div className="max-w-7xl w-[85%] mx-auto grid grid-cols-1 gap-8 rounded-2xl overflow-hidden shadow-lg">
+          <Blurb 
+              media={{
+                type: "image",
+                src: "/services-image.webp",
+                alt: "Services card image.",
+                width: 700,
+                height: 500,
+              }}
+              text={
+                <>
+                  <div className="flex flex-col lg:pt-8 gap-2.5">
+                    <h3 className="pl-2.5 border-l-4 border-brand-navy text-brand-navy">
+                      Services built for life after install
+                    </h3>
+                    <p className="font-medium">Installing POS is straightforward. Keeping it running at scale is where complexity shows up.</p>
+                    <p>
+                      <span className="font-bold">Procurement</span>, <span className="font-bold">Deployment</span>, <span className="font-bold">Low Voltage Cabling</span>, <span className="font-bold">Maintenance</span>, and <span className="font-bold">Disposition</span>. 
+                      Five service lines that keep POS running, in one area or end-to-end.</p>
+                    <p></p>
+                  </div>
+                </>
+              }
+              link={{
+                href: "/services",
+                label: "See How We Support The Lifecycle",
+                variant: "dark",
+              }}
+              reverse
+              textColor="text-brand-black"
+              bgColor="bg-white"
+          />
+        </div>
+        <div className="max-w-7xl w-[85%] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <Card
             text={
               <>
-                <h3 className="pl-2.5 border-l-4 border-brand-navy text-brand-navy">Hardware that fits into a bigger picture</h3>
-                <p className="font-medium">Hardware decisions shouldn't create downstream problems.</p>
-                <p>We source new and refurbished POS hardware that’s designed to deploy cleanly, 
-                operate reliably, and integrate into a long-term lifecycle.</p>
+                <h3 className="text-brand-navy">Buy New</h3>
+                <p className="">
+                  New POS hardware from every major manufacturer, shipped nationwide.
+                </p>
               </>
             }
             link={{
               href: "/products#pos",
-              label: "Explore Hardware",
+              label: "Shop Hardware",
               variant: "dark",
               prefetch: false
             }}
           />
-          <Card 
-            imageSrc="/services-image.webp"
-            imageAlt="Services card image"
-            imageWidth={669}
-            imageHeight={375}
+          <Card
             text={
               <>
-                <h3 className="pl-2.5 border-l-4 border-brand-navy text-brand-navy">Services built for life after install</h3>
-                <p className="font-medium">Installing POS is straightforward. Keeping it running at scale is where complexity shows up.</p>
-                <p>Our services exist to take that weight off your teams whether you need support in one area or end-to-end.</p>
+                <h3 className="text-brand-navy">Buy Refurbished</h3>
+                <p className="">
+                  Certified refurbished terminals and peripherals, up to 60% below new.
+                </p>
               </>
             }
             link={{
               href: "/services",
-              label: "See How We Support The Lifecycle",
+              label: "See Refurbished",
               variant: "dark",
               prefetch: false
             }}
           />
-        </div> */}
+          <Card
+            text={
+              <>
+                <h3 className="text-brand-navy">Buyback & Trade-In</h3>
+                <p className="">
+                  Sell your used POS hardware for payment, or trade it in for credit toward new or 
+                  refurbished, with 10% added.
+                </p>
+              </>
+            }
+            link={{
+              href: "/products#pos",
+              label: "Send Your Hardware List",
+              variant: "dark",
+              prefetch: false
+            }}
+          />
+          <Card
+            text={
+              <>
+                <h3 className="text-brand-navy">Buyback & Trade-In</h3>
+                <p className="">
+                  Sell your used POS hardware for payment, or trade it in for credit toward new or 
+                  refurbished, with 10% added.
+                </p>
+              </>
+            }
+            link={{
+              href: "/products#pos",
+              label: "Send Your Hardware List",
+              variant: "dark",
+              prefetch: false
+            }}
+          />
+          <Card
+            text={
+              <>
+                <h3 className="text-brand-navy">Buyback & Trade-In</h3>
+                <p className="">
+                  Sell your used POS hardware for payment, or trade it in for credit toward new or 
+                  refurbished, with 10% added.
+                </p>
+              </>
+            }
+            link={{
+              href: "/products#pos",
+              label: "Send Your Hardware List",
+              variant: "dark",
+              prefetch: false
+            }}
+          />
+        </div>
       </section>
 
       <section className="w-[80%] my-15 mx-auto">
