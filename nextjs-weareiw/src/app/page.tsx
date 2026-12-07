@@ -179,19 +179,20 @@ export default function IndexPage() {
               bgColor="bg-white"
           />
         </div>
-        <div className="max-w-7xl w-[85%] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div id="servicesParent" className="max-w-7xl w-[85%] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
           <Card
             text={
               <>
-                <h3 className="text-brand-navy">Buy New</h3>
+                <h3 className="text-lg font-bold text-brand-navy">Procurement</h3>
                 <p className="">
-                  New POS hardware from every major manufacturer, shipped nationwide.
+                  New and refurbished POS hardware from every major manufacturer, sourced and stocked 
+                  in our 240,000 sq ft facility.
                 </p>
               </>
             }
             link={{
-              href: "/products#pos",
-              label: "Shop Hardware",
+              href: "/services/procurement",
+              label: "See Procurement",
               variant: "dark",
               prefetch: false
             }}
@@ -199,15 +200,16 @@ export default function IndexPage() {
           <Card
             text={
               <>
-                <h3 className="text-brand-navy">Buy Refurbished</h3>
+                <h3 className="text-lg font-bold text-brand-navy">Deployment</h3>
                 <p className="">
-                  Certified refurbished terminals and peripherals, up to 60% below new.
+                  Staging, imaging, kitting, and install for multi-site rollouts. 1,000+ rollouts 
+                  delivered in under 8 weeks.
                 </p>
               </>
             }
             link={{
-              href: "/services",
-              label: "See Refurbished",
+              href: "/services/deployment",
+              label: "See Deployment",
               variant: "dark",
               prefetch: false
             }}
@@ -215,16 +217,16 @@ export default function IndexPage() {
           <Card
             text={
               <>
-                <h3 className="text-brand-navy">Buyback & Trade-In</h3>
+                <h3 className="text-lg font-bold text-brand-navy">Low Voltage Cabling</h3>
                 <p className="">
-                  Sell your used POS hardware for payment, or trade it in for credit toward new or 
-                  refurbished, with 10% added.
+                  Structured cabling to OSHA and BICSI standards, labeled, tested, and certified. 
+                  5,000,000+ feet installed.
                 </p>
               </>
             }
             link={{
-              href: "/products#pos",
-              label: "Send Your Hardware List",
+              href: "/services/low-voltage",
+              label: "See Cabling",
               variant: "dark",
               prefetch: false
             }}
@@ -232,16 +234,16 @@ export default function IndexPage() {
           <Card
             text={
               <>
-                <h3 className="text-brand-navy">Buyback & Trade-In</h3>
+                <h3 className="text-lg font-bold text-brand-navy">Maintenance</h3>
                 <p className="">
-                  Sell your used POS hardware for payment, or trade it in for credit toward new or 
-                  refurbished, with 10% added.
+                  1,850+ field technicians within 100 miles of 99% of the U.S. 90% of service calls 
+                  resolved the same day.
                 </p>
               </>
             }
             link={{
-              href: "/products#pos",
-              label: "Send Your Hardware List",
+              href: "/services/maintenance",
+              label: "See Maintenance",
               variant: "dark",
               prefetch: false
             }}
@@ -249,16 +251,16 @@ export default function IndexPage() {
           <Card
             text={
               <>
-                <h3 className="text-brand-navy">Buyback & Trade-In</h3>
+                <h3 className="text-lg font-bold text-brand-navy">Disposition</h3>
                 <p className="">
-                  Sell your used POS hardware for payment, or trade it in for credit toward new or 
-                  refurbished, with 10% added.
+                  Removal, data destruction, buyback, and certified recycling, under documented chain 
+                  of custody.
                 </p>
               </>
             }
             link={{
-              href: "/products#pos",
-              label: "Send Your Hardware List",
+              href: "/services/disposition",
+              label: "See Disposition",
               variant: "dark",
               prefetch: false
             }}
