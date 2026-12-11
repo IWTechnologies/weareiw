@@ -69,7 +69,7 @@ export default async function ProductsPage() {
                             <Blurb 
                             media={{
                                 type: "image",
-                                src: "/aboutImages/PartnersCollageNew.webp",
+                                src: "/aboutImages/IWPartnerLogos.webp",
                                 alt: "Image displaying all IW Technologies Partners",
                                 width: 700,
                                 height: 500,
