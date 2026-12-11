@@ -15,9 +15,10 @@ type CardProps = {
             prefetch?: boolean;
         };
     bgColor?: "bg-white" | "bg-brand-black";
+    justify?: "" | "justify-between";
 };
 
-export default function Card({ imageSrc="", imageAlt="", imageWidth=0, imageHeight=0, text, link, bgColor="bg-white" }: CardProps) {
+export default function Card({ imageSrc="", imageAlt="", imageWidth=0, imageHeight=0, text, link, bgColor="bg-white", justify="" }: CardProps) {
     return (
         <div 
         className={`w-full h-full flex flex-col rounded-md ${bgColor} shadow-lg overflow-hidden`}>
@@ -27,7 +28,7 @@ export default function Card({ imageSrc="", imageAlt="", imageWidth=0, imageHeig
                 sizes="(max-width: 1024px) 100vw, 512px" />
             )}
             
-            <div className="h-full flex flex-col gap-2 p-6 text-brand-black">
+            <div className={`h-full flex flex-col ${justify} gap-2 p-6 text-brand-black`}>
                 {text}
                 {link && (
                     <div className="flex grow items-end">

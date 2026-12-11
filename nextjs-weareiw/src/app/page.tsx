@@ -379,6 +379,91 @@ export default function IndexPage() {
         </div>
       </section>
 
+      <section id="testimonies"
+      className="w-full flex flex-col items-center py-10 gap-8">
+        <div className="w-[85%] mx-auto mb-5 text-brand-black text-center">
+          <h2>
+            What our name sounds like when we're not in the room.
+          </h2>
+          <h3 className="">
+              Real notes from the people who run the floor: grocery, retail, hospitality, and restaurants.
+            </h3>
+        </div>
+        <div className="max-w-7xl w-[85%] lg:h-fit xl:h-72 mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <Card
+            text={
+              <>
+                <div className="flex flex-col gap-2">
+                  <h4 className="text-brand-navy">GROCERY</h4>
+                  <p className="text-xl font-accent">
+                    “They're clutch.<span className="text-brand-gold"> They're on point.</span>”
+                  </p>
+                </div>
+                <div className="flex flex-col text-sm">
+                  <p className="font-semibold">IT Vendor Manager</p>
+                  <p className="text-xs">Fortune 500 grocery chain</p>
+                </div>
+              </>
+            }
+            justify="justify-between"
+          />
+          <Card
+            text={
+              <>
+                <div className="flex flex-col gap-2">
+                  <h4 className="text-brand-navy">RETAIL</h4>
+                  <p className="text-xl font-accent">
+                    “Cyndi brought Terry in within two minutes.
+                    <span className="text-brand-gold"> They need superhero capes to wear.</span>”
+                  </p>
+                </div>
+                <div className="flex flex-col text-sm">
+                  <p className="font-semibold">Store Operations Manager</p>
+                  <p className="text-xs">National retail group</p>
+                </div>
+              </>
+            }
+            justify="justify-between"
+          />
+          <Card
+            text={
+              <>
+              <div className="flex flex-col gap-2">
+                <h4 className="text-brand-navy">HOSPITALITY</h4>
+                <p className="text-xl font-accent">
+                  “Packaged extremely well and shipped so quickly...
+                  <span className="text-brand-gold"> I'll pass your info to other park managers.</span>”
+                </p>
+              </div>
+              <div className="flex flex-col text-sm">
+                <p className="font-semibold">IT Manager</p>
+                <p className="text-xs">Leading North American theme park</p>
+              </div>
+              </>
+            }
+            justify="justify-between"
+          />
+          <Card
+            text={
+              <>
+                <div className="flex flex-col gap-2">
+                  <h4 className="text-brand-navy">RESTAURANTS</h4>
+                  <p className="text-xl font-accent">
+                    “He was a huge help 
+                    <span className="text-brand-gold"> getting everything set up and executed perfectly.</span>”
+                  </p>
+                </div>
+                <div className="flex flex-col text-sm">
+                  <p className="font-semibold">Operations Manager</p>
+                  <p className="text-xs">Leading national fast-casual restaurant</p>
+                </div>
+              </>
+            }
+            justify="justify-between"
+          />
+        </div>
+      </section>
+
       <section className="w-full my-15 mx-auto">
         <div className="max-w-381 w-[80%] mx-auto flex flex-col items-center">
           <div className="text-brand-black text-center">
