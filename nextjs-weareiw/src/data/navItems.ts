@@ -19,6 +19,7 @@ export const navItems: NavItem[] = [
         submenu: [
             { label: "Partners", href: "/products#partners" },
             { label: "Featured POS Solutions", href: "/products#pos" },
+            { label: "POS Hardware Buyback & Trade-In", href: "/products/buy-back" },
         ],
     },
     {

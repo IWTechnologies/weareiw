@@ -137,7 +137,7 @@ export default function IndexPage() {
               </>
             }
             link={{
-              href: "/products#pos",
+              href: "/products/buy-back",
               label: "Send Your Hardware List",
               variant: "dark",
               prefetch: false
