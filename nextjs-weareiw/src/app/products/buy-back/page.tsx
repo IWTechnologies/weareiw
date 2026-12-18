@@ -90,7 +90,7 @@ export default function DeploymentPage() {
                                         1.
                                     </h3>
                                     <p className="p-4 bg-brand-navy rounded-tr-2xl">Send your list</p>
-                                    <p className="p-4 bg-brand-navy rounded-b-2xl">
+                                    <p className="grow p-4 bg-brand-navy rounded-b-2xl">
                                         Make, model, and quantity is plenty to start. Part numbers and configurations sharpen the offer.
                                     </p>
                                 </div>
@@ -105,7 +105,7 @@ export default function DeploymentPage() {
                                         2.
                                     </h3>
                                     <p className="p-4 bg-brand-navy rounded-tr-2xl">We price the project</p>
-                                    <p className="p-4 bg-brand-navy rounded-b-2xl">
+                                    <p className="grow p-4 bg-brand-navy rounded-b-2xl">
                                         The offer reflects how many sites are involved and where they are, your timeline, whether equipment 
                                         comes back on consolidated pallets or site by site, who covers shipping, whether cables and power 
                                         supplies are included, and how it's packed.
@@ -122,7 +122,7 @@ export default function DeploymentPage() {
                                         3.
                                     </h3>
                                     <p className="p-4 bg-brand-navy rounded-tr-2xl">We pull it, or you ship it</p>
-                                    <p className="p-4 bg-brand-navy rounded-b-2xl">
+                                    <p className="grow p-4 bg-brand-navy rounded-b-2xl">
                                         Our field technicians can deinstall on-site under documented chain of custody, 
                                         or your team can ship consolidated pallets to our facility in Elgin, IL.
                                     </p>
@@ -138,7 +138,7 @@ export default function DeploymentPage() {
                                         4.
                                     </h3>
                                     <p className="p-4 bg-brand-navy rounded-tr-2xl">You choose payment or credit</p>
-                                    <p className="p-4 bg-brand-navy rounded-b-2xl">
+                                    <p className="grow p-4 bg-brand-navy rounded-b-2xl">
                                         When the project is complete, we pay the agreed value. 
                                         Or apply it as credit toward new or refurbished hardware or on-site services, with 10% added.
                                     </p>
